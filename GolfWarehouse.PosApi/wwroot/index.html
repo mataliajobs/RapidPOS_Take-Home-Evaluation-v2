@@ -1,0 +1,60 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GolfWarehouse POS API</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #0e1726;
+            color: #e3e6eb;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        h1 {
+            color: #4cc9f0;
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.1rem;
+            margin: 4px 0;
+        }
+
+        .box {
+            background: #1b263b;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.4);
+            text-align: center;
+        }
+
+        small {
+            color: #8892b0;
+        }
+    </style>
+</head>
+<body>
+    <div class="box">
+        <h1>🏌️‍♂️ GolfWarehouse POS API</h1>
+        <p>Welcome! The API is running successfully.</p>
+        <p id="env"></p>
+        <p id="server"></p>
+        <small>Developed by Michael Atalia</small>
+    </div>
+
+    <script>
+    // Dynamically display hostname and port
+    const host = window.location.hostname;
+    const port = window.location.port;
+    document.getElementById("server").textContent = `Server: ${host}:${port}`;
+    document.getElementById("env").textContent = "Environment: Development";
+    </script>
+</body>
+</html>

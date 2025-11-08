@@ -1,1 +1,2 @@
-# RapidPOS_Take-Home-Evaluation-v2
+# Michael A. Atalia RecruitGo
+

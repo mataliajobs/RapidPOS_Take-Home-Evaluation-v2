@@ -1,0 +1,45 @@
+https://localhost:7067/api/test_connection
+
+https://localhost:7067/api/pos/doc_hdr
+sample body:
+
+{
+  "strId": "EAST",
+  "staId": "2",
+  "drwId": "DRW01",
+  "drwSessionId": "100000000000104",
+  "tktNo": "202511080123",
+  "docTyp": "T",
+  "custNo": "CUST0001",
+  "slsRep": "mike",
+  "stkLocId": "EAST",
+  "prcLocId": "EAST",
+  "ref": "in-store sale",
+  "taxCod": "VAT12",
+  "lstMaintUsrId": "mike",
+  "items": [
+    {
+      "itemNo": "ADM-TL9",
+      "dim1": "*",
+      "dim2": "*",
+      "dim3": "*",
+      "qty": 1,
+      "priceOverride": 120.00,
+      "linTyp": "S",
+      "descr": "Golf Ball Set"
+    },
+    {
+      "itemNo": "ADM-VMI",
+      "qty": 2,
+      "priceOverride": 65.00,
+      "linTyp": "S",
+      "descr": "Golf Glove (Left Hand)"
+    }
+  ],
+  "payments": [
+    {
+      "method": "C",
+      "amount": 300.00
+    }
+  ]
+}

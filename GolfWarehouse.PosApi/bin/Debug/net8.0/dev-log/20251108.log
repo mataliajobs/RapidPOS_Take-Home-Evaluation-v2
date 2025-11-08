@@ -1,0 +1,4 @@
+2025-11-08 19:41:33 | SUCCESS | 404 | GET / | IP: ::1 | Duration: 43 ms
+2025-11-08 19:42:32 | SUCCESS | 404 | GET / | IP: ::1 | Duration: 54 ms
+2025-11-08 19:42:36 | SUCCESS | 200 | GET /api/test_connection | IP: ::1 | Duration: 1182 ms
+2025-11-08 19:46:55 | SUCCESS | 404 | GET / | IP: ::1 | Duration: 5080 ms
